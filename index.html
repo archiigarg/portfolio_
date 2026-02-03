@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Portfolio</title>
+
+  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
+
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  
+  <main>
+
+    
+    <aside class="sidebar" data-sidebar>
+
+      <div class="sidebar-info">
+
+     
+
+        <div class="info-content">
+          <h1 class="name" title="Archi Garg">Archi Garg</h1>
+
+          <p class="title">Full Stack Developer</p>
+        </div>
+
+        <button class="info_more-btn" data-sidebar-btn>
+          <span>Show Contacts</span>
+
+          <ion-icon name="chevron-down"></ion-icon>
+        </button>
+
+      </div>
+
+      <div class="sidebar-info_more">
+
+        <div class="separator"></div>
+
+        <ul class="contacts-list">
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="mail-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Email</p>
+
+              <a href="mailto:archi.garg2006@gmail.com" class="contact-link">archi.garg2006@gmail.com</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="phone-portrait-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Phone</p>
+
+              <a href="tel:+918800857581" class="contact-link">+91 8800857581</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="calendar-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Birthday</p>
+
+              <time datetime="2006-01-01">April 20, 2006</time>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="location-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Location</p>
+
+              <address>Ghaziabad, Uttar Pradesh, India</address>
+            </div>
+
+          </li>
+
+        </ul>
+
+        <div class="separator"></div>
+
+        <ul class="social-list">
+
+          <li class="social-item">
+            <a href="https://www.linkedin.com/in/archigarg20/" class="social-link">
+              <ion-icon name="logo-linkedin"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="https://github.com/archiigarg" class="social-link">
+              <ion-icon name="logo-github"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="mailto:archi.garg2006@gmail.com" class="social-link">
+              <ion-icon name="mail-outline"></ion-icon>
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </aside>
+
+
+
+
+
+    <!--
+      - #main-content
+    -->
+
+    <div class="main-content">
+
+      <!--
+        - #NAVBAR
+      -->
+
+      <nav class="navbar">
+
+        <ul class="navbar-list">
+
+          <li class="navbar-item">
+            <button class="navbar-link  active" data-nav-link>About</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Resume</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Contact</button>
+          </li>
+
+        </ul>
+
+      </nav>
+
+
+
+
+
+      <!--
+        - #ABOUT
+      -->
+
+      <article class="about  active" data-page="about">
+
+        <header>
+          <h2 class="h2 article-title">About me</h2>
+        </header>
+
+        <section class="about-text">
+          <p>
+            I'm a passionate Software Developer from Ghaziabad, Uttar Pradesh, India, currently pursuing Computer Science and Engineering with specialization in Data Science at Vellore Institute of Technology. I enjoy turning complex problems into simple, efficient, and innovative software solutions.
+          </p>
+
+          <p>
+            My goal is to build applications that are not only functional and user-friendly but also scalable and performant. I have experience in full-stack development, from creating interactive dashboards to building robust backend systems. I'm passionate about learning new technologies and implementing them in real-world projects.
+          </p>
+        </section>
+
+
+        <!--
+          - service
+        -->
+
+        <section class="service">
+
+          <h3 class="h3 service-title">What I'm doing</h3>
+
+          <ul class="service-list">
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Full Stack Development</h4>
+
+                <p class="service-item-text">
+                  Building modern, responsive web applications using React, JavaScript, and CSS frameworks like Tailwind CSS.
+                </p>
+              </div>
+
+            </li>
+
+          </ul>
+
+        </section>
+
+
+        <!--
+          - projects
+        -->
+
+        <section class="projects">
+
+          <h3 class="h3 service-title">Projects</h3>
+
+          <ul class="service-list">
+
+            <li class="service-item">
+              <a href="https://github.com/archiigarg/careersprint" target="_blank" style="text-decoration: none; color: inherit; display: block;">
+                <div class="service-content-box">
+                  <h4 class="h4 service-item-title" style="color: #ff6b35;">CareerSprint – Placement Progress Tracker</h4>
+                  <p class="service-item-text">
+                    A comprehensive placement tracking system built with React, TypeScript, Tailwind CSS, Firebase Auth, Node.js, and MongoDB. Helps students track and visualize their placement preparation progress.
+                  </p>
+                </div>
+              </a>
+            </li>
+
+            <li class="service-item">
+              <a href="https://github.com/archiigarg/alarm_monitoring_dashboard" target="_blank" style="text-decoration: none; color: inherit; display: block;">
+                <div class="service-content-box">
+                  <h4 class="h4 service-item-title" style="color: #4facfe;">Telemetry Monitoring Dashboard</h4>
+                  <p class="service-item-text">
+                    A real-time IoT monitoring dashboard developed during internship at Schneider Electric. Built with React, Node.js, and Zeabus, featuring JWT authentication, alarm-driven ticketing with RabbitMQ, and Docker containerization.
+                  </p>
+                </div>
+              </a>
+            </li>
+
+            <li class="service-item">
+              <a href="https://github.com/archiigarg/HackQuad" target="_blank" style="text-decoration: none; color: inherit; display: block;">
+                <div class="service-content-box">
+                  <h4 class="h4 service-item-title" style="color: #88d8a3;">Restaurant Recommendation Website</h4>
+                  <p class="service-item-text">
+                    A frontend web application built with HTML, CSS, JavaScript, Firebase Auth for students near VIT Vellore to log expenses and get restaurant suggestions based on budget.
+                  </p>
+                </div>
+              </a>
+            </li>
+
+          </ul>
+
+        </section>
+
+
+      </article>
+
+
+
+
+
+      <!--
+        - #RESUME
+      -->
+
+      <article class="resume" data-page="resume">
+
+        <header>
+          <h2 class="h2 article-title">Resume</h2>
+        </header>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Education</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Vellore Institute of Technology (VIT)</h4>
+
+              <span>Sep 2023 — Present</span>
+
+              <p class="timeline-text">
+                Bachelor of Technology in Computer Science and Engineering with specialization in Data Science. Currently having a CGPA of 9.50, located in Vellore, Tamil Nadu.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Ch. Chhabil Dass Public School, Ghaziabad</h4>
+
+              <span>2021 — 2023</span>
+
+              <p class="timeline-text">
+                Intermediate (12th Standard) with 95% marks. High School (10th Standard) with 97.2% marks.
+              </p>
+
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Experience</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Software Intern — Schneider Electric</h4>
+
+              <span>May 2025 — July 2025</span>
+
+              <p class="timeline-text">
+                Developed a real-time Telemetry Monitoring & Ticketing Dashboard for IoT devices using React, Node.js, and Zeabus. Implemented JWT-based authentication, alarm-driven ticket logic with RabbitMQ, Docker containerization, and email notifications with Node Mailer.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">ISTE-VIT Chapter Member</h4>
+
+              <span>June 2024 — Present</span>
+
+              <p class="timeline-text">
+                Contributing to multiple web development and backend projects under ISTE. Organizing team member for Synapse, a major hackathon during Yantra 2025. Active in collaborative development and event organization.
+              </p>
+
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="skill">
+
+          <h3 class="h3 skills-title">My skills</h3>
+
+          <div style="margin-bottom: 30px;">
+            <h4 style="color: #ffdb70; margin-bottom: 15px; font-size: 16px;">Languages</h4>
+            <div class="content-card" style="padding: 20px;">
+              <ul class="skills-list" style="display: flex; flex-wrap: wrap; gap: 15px; margin: 0; padding: 0; list-style: none;">
+                <li class="skills-item" style="flex: 0 0 calc(16.666% - 12px); min-width: 120px; text-align: center; padding: 12px; border-radius: 8px; background-color: rgba(255, 255, 255, 0.05);">
+                  <h5 class="h5" style="margin: 0; color: #fff; font-size: 14px;">Python</h5>
+                </li>
+                <li class="skills-item" style="flex: 0 0 calc(16.666% - 12px); min-width: 120px; text-align: center; padding: 12px; border-radius: 8px; background-color: rgba(255, 255, 255, 0.05);">
+                  <h5 class="h5" style="margin: 0; color: #fff; font-size: 14px;">Java</h5>
+                </li>
+                <li class="skills-item" style="flex: 0 0 calc(16.666% - 12px); min-width: 120px; text-align: center; padding: 12px; border-radius: 8px; background-color: rgba(255, 255, 255, 0.05);">
+                  <h5 class="h5" style="margin: 0; color: #fff; font-size: 14px;">C</h5>
+                </li>
+                <li class="skills-item" style="flex: 0 0 calc(16.666% - 12px); min-width: 120px; text-align: center; padding: 12px; border-radius: 8px; background-color: rgba(255, 255, 255, 0.05);">
+                  <h5 class="h5" style="margin: 0; color: #fff; font-size: 14px;">C++</h5>
+                </li>
+                <li class="skills-item" style="flex: 0 0 calc(16.666% - 12px); min-width: 120px; text-align: center; padding: 12px; border-radius: 8px; background-color: rgba(255, 255, 255, 0.05);">
+                  <h5 class="h5" style="margin: 0; color: #fff; font-size: 14px;">JavaScript</h5>
+                </li>
+                <li class="skills-item" style="flex: 0 0 calc(16.666% - 12px); min-width: 120px; text-align: center; padding: 12px; border-radius: 8px; background-color: rgba(255, 255, 255, 0.05);">
+                  <h5 class="h5" style="margin: 0; color: #fff; font-size: 14px;">TypeScript</h5>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div style="margin-bottom: 30px;">
+            <h4 style="color: #ffdb70; margin-bottom: 15px; font-size: 16px;">Frameworks & Libraries</h4>
+            <div class="content-card" style="padding: 20px;">
+              <ul class="skills-list" style="display: flex; flex-wrap: wrap; gap: 15px; margin: 0; padding: 0; list-style: none;">
+                <li class="skills-item" style="flex: 0 0 calc(16.666% - 12px); min-width: 120px; text-align: center; padding: 12px; border-radius: 8px; background-color: rgba(255, 255, 255, 0.05);">
+                  <h5 class="h5" style="margin: 0; color: #fff; font-size: 14px;">React.js</h5>
+                </li>
+                <li class="skills-item" style="flex: 0 0 calc(16.666% - 12px); min-width: 120px; text-align: center; padding: 12px; border-radius: 8px; background-color: rgba(255, 255, 255, 0.05);">
+                  <h5 class="h5" style="margin: 0; color: #fff; font-size: 14px;">Node.js</h5>
+                </li>
+                <li class="skills-item" style="flex: 0 0 calc(16.666% - 12px); min-width: 120px; text-align: center; padding: 12px; border-radius: 8px; background-color: rgba(255, 255, 255, 0.05);">
+                  <h5 class="h5" style="margin: 0; color: #fff; font-size: 14px;">Express.js</h5>
+                </li>
+                <li class="skills-item" style="flex: 0 0 calc(16.666% - 12px); min-width: 120px; text-align: center; padding: 12px; border-radius: 8px; background-color: rgba(255, 255, 255, 0.05);">
+                  <h5 class="h5" style="margin: 0; color: #fff; font-size: 14px;">Tailwind CSS</h5>
+                </li>
+                <li class="skills-item" style="flex: 0 0 calc(16.666% - 12px); min-width: 120px; text-align: center; padding: 12px; border-radius: 8px; background-color: rgba(255, 255, 255, 0.05);">
+                  <h5 class="h5" style="margin: 0; color: #fff; font-size: 14px;">Zustand</h5>
+                </li>
+                
+                <li class="skills-item" style="flex: 0 0 calc(16.666% - 12px); min-width: 120px; text-align: center; padding: 12px; border-radius: 8px; background-color: rgba(255, 255, 255, 0.05);">
+                  <h5 class="h5" style="margin: 0; color: #fff; font-size: 14px;">MSW</h5>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div style="margin-bottom: 30px;">
+            <h4 style="color: #ffdb70; margin-bottom: 15px; font-size: 16px;">Tools & Platforms</h4>
+            <div class="content-card" style="padding: 20px;">
+              <ul class="skills-list" style="display: flex; flex-wrap: wrap; gap: 15px; margin: 0; padding: 0; list-style: none;">
+                <li class="skills-item" style="flex: 0 0 calc(16.666% - 12px); min-width: 120px; text-align: center; padding: 12px; border-radius: 8px; background-color: rgba(255, 255, 255, 0.05);">
+                  <h5 class="h5" style="margin: 0; color: #fff; font-size: 14px;">Git</h5>
+                </li>
+                <li class="skills-item" style="flex: 0 0 calc(16.666% - 12px); min-width: 120px; text-align: center; padding: 12px; border-radius: 8px; background-color: rgba(255, 255, 255, 0.05);">
+                  <h5 class="h5" style="margin: 0; color: #fff; font-size: 14px;">Docker</h5>
+                </li>
+                <li class="skills-item" style="flex: 0 0 calc(16.666% - 12px); min-width: 120px; text-align: center; padding: 12px; border-radius: 8px; background-color: rgba(255, 255, 255, 0.05);">
+                  <h5 class="h5" style="margin: 0; color: #fff; font-size: 14px;">RabbitMQ</h5>
+                </li>
+                <li class="skills-item" style="flex: 0 0 calc(16.666% - 12px); min-width: 120px; text-align: center; padding: 12px; border-radius: 8px; background-color: rgba(255, 255, 255, 0.05);">
+                  <h5 class="h5" style="margin: 0; color: #fff; font-size: 14px;">MongoDB</h5>
+                </li>
+                <li class="skills-item" style="flex: 0 0 calc(16.666% - 12px); min-width: 120px; text-align: center; padding: 12px; border-radius: 8px; background-color: rgba(255, 255, 255, 0.05);">
+                  <h5 class="h5" style="margin: 0; color: #fff; font-size: 14px;">Firebase Auth</h5>
+                </li>
+                <li class="skills-item" style="flex: 0 0 calc(16.666% - 12px); min-width: 120px; text-align: center; padding: 12px; border-radius: 8px; background-color: rgba(255, 255, 255, 0.05);">
+                  <h5 class="h5" style="margin: 0; color: #fff; font-size: 14px;">JWT</h5>
+                </li>
+                <li class="skills-item" style="flex: 0 0 calc(16.666% - 12px); min-width: 120px; text-align: center; padding: 12px; border-radius: 8px; background-color: rgba(255, 255, 255, 0.05);">
+                  <h5 class="h5" style="margin: 0; color: #fff; font-size: 14px;">Nodemailer</h5>
+                </li>
+                <li class="skills-item" style="flex: 0 0 calc(16.666% - 12px); min-width: 120px; text-align: center; padding: 12px; border-radius: 8px; background-color: rgba(255, 255, 255, 0.05);">
+                  <h5 class="h5" style="margin: 0; color: #fff; font-size: 14px;">CSV Export</h5>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div style="margin-bottom: 30px;">
+            <h4 style="color: #ffdb70; margin-bottom: 15px; font-size: 16px;">Web Technologies</h4>
+            <div class="content-card" style="padding: 20px;">
+              <ul class="skills-list" style="display: flex; flex-wrap: wrap; gap: 15px; margin: 0; padding: 0; list-style: none;">
+                <li class="skills-item" style="flex: 0 0 calc(16.666% - 12px); min-width: 120px; text-align: center; padding: 12px; border-radius: 8px; background-color: rgba(255, 255, 255, 0.05);">
+                  <h5 class="h5" style="margin: 0; color: #fff; font-size: 14px;">HTML</h5>
+                </li>
+                <li class="skills-item" style="flex: 0 0 calc(16.666% - 12px); min-width: 120px; text-align: center; padding: 12px; border-radius: 8px; background-color: rgba(255, 255, 255, 0.05);">
+                  <h5 class="h5" style="margin: 0; color: #fff; font-size: 14px;">CSS</h5>
+                </li>
+                <li class="skills-item" style="flex: 0 0 calc(16.666% - 12px); min-width: 120px; text-align: center; padding: 12px; border-radius: 8px; background-color: rgba(255, 255, 255, 0.05);">
+                  <h5 class="h5" style="margin: 0; color: #fff; font-size: 14px;">REST APIs</h5>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+        </section>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="trophy-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Certificates</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Generative AI</h4>
+
+              <span>IBM</span>
+
+              <p class="timeline-text">
+                Completed a course on Generative AI, covering foundational concepts and practical applications in software development.
+              </p>
+
+            </li>
+
+          </ol>
+
+        </section>
+
+      </article>
+
+
+
+
+
+      <!--
+        - #CONTACT
+      -->
+
+      <article class="contact" data-page="contact">
+
+        <header>
+          <h2 class="h2 article-title">Contact</h2>
+        </header>
+
+        <section class="contact-info">
+          <div class="contact-details">
+            <h3 class="h3">Get in Touch</h3>
+            
+            <ul class="contact-list">
+              <li class="contact-item">
+                <div class="icon-box">
+                  <ion-icon name="mail-outline"></ion-icon>
+                </div>
+                <div class="contact-info">
+                  <p class="contact-title">Email</p>
+                  <a href="mailto:archi.garg2006@gmail.com" class="contact-link">archi.garg2006@gmail.com</a>
+                </div>
+              </li>
+
+              <li class="contact-item">
+                <div class="icon-box">
+                  <ion-icon name="phone-portrait-outline"></ion-icon>
+                </div>
+                <div class="contact-info">
+                  <p class="contact-title">Phone</p>
+                  <a href="tel:+918800857581" class="contact-link">+91 8800857581</a>
+                </div>
+              </li>
+
+              <li class="contact-item">
+                <div class="icon-box">
+                  <ion-icon name="location-outline"></ion-icon>
+                </div>
+                <div class="contact-info">
+                  <p class="contact-title">Location</p>
+                  <address>Ghaziabad, Uttar Pradesh, India</address>
+                </div>
+              </li>
+
+              <li class="contact-item">
+                <div class="icon-box">
+                  <ion-icon name="logo-linkedin"></ion-icon>
+                </div>
+                <div class="contact-info">
+                  <p class="contact-title">LinkedIn</p>
+                  <a href="https://www.linkedin.com/in/archigarg20" class="contact-link" target="_blank">linkedin.com/in/archigarg20</a>
+                </div>
+              </li>
+
+              <li class="contact-item">
+                <div class="icon-box">
+                  <ion-icon name="logo-github"></ion-icon>
+                </div>
+                <div class="contact-info">
+                  <p class="contact-title">GitHub</p>
+                  <a href="https://github.com/archiigarg" class="contact-link" target="_blank">github.com/archiigarg</a>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+      </article>
+
+    </div>
+
+  </main>
+
+
+
+
+
+
+  <!--
+    - custom js link
+  -->
+  <script src="./assets/js/script.js"></script>
+
+  <!--
+    - ionicon link
+  -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
